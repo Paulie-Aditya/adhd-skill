@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "adhd",
-      "description": "Short, skimmable replies with no walls of text. Answer first, about 8 lines, key words in bold. Risks, failures and decisions are never cut.",
+      "description": "Short, skimmable replies with no walls of text. Answer first, about 8 lines, or 3 with max. Risks, failures and decisions are never cut.",
       "source": "./",
       "category": "productivity",
       "homepage": "https://github.com/Paulie-Aditya/adhd-skill"
