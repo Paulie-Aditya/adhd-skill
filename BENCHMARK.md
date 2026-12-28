@@ -1,6 +1,6 @@
 # Benchmark
 
-Run on 2026-12-29 with skill v1.1.0. 10 prompts, 3 runs each, 4 setups: 120 replies.
+Run on 2026-12-29 with skill v1.1.0 on Claude Opus 5.6. 10 prompts, 3 runs each, 4 setups: 120 replies.
 
 | | Average words | Checklist facts kept | Risks kept |
 |---|---:|---:|---:|
