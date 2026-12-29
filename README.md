@@ -79,12 +79,7 @@ Keep every reply short and skimmable:
 
 ## Install without the plugin
 
-It's one Markdown file. Copy it into your skills folder:
-
-```
-mkdir -p ~/.claude/skills/adhd
-curl -fsSL https://raw.githubusercontent.com/Paulie-Aditya/adhd-skill/main/skills/adhd/SKILL.md -o ~/.claude/skills/adhd/SKILL.md
-```
+It's one Markdown file. Save [`skills/adhd/SKILL.md`](skills/adhd/SKILL.md) as `~/.claude/skills/adhd/SKILL.md`.
 
 To change the rules, edit [`skills/adhd/SKILL.md`](skills/adhd/SKILL.md).
 
