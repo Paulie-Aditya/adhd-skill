@@ -1,7 +1,7 @@
 {
   "name": "adhd",
   "displayName": "ADHD",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Short, skimmable replies with no walls of text. Answer first, about 8 lines, or 3 with max. Risks, failures and decisions are never cut.",
   "author": {
     "name": "Aditya Paul",
@@ -12,5 +12,5 @@
   "documentationUrl": "https://github.com/Paulie-Aditya/adhd-skill#readme",
   "supportUrl": "https://github.com/Paulie-Aditya/adhd-skill/issues",
   "license": "MIT",
-  "keywords": ["adhd", "concise", "tldr", "output-style", "productivity"]
+  "keywords": ["adhd", "concise", "tldr", "brevity", "productivity"]
 }

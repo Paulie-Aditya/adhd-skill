@@ -2,16 +2,9 @@
 
 **Short, skimmable Claude replies. No walls of text.**
 
-A small skill for [Claude Code](https://claude.com/claude-code). Type `/adhd` and every reply for the rest of the session is written to be read in about 10 seconds. `/adhd max` goes even shorter.
+A small skill for Claude Code. Type `/adhd` and every reply for the rest of the session is written to be read in about 10 seconds. `/adhd max` goes even shorter.
 
-## Install
-
-In Claude Code:
-
-```
-/plugin marketplace add Paulie-Aditya/adhd-skill
-/plugin install adhd@adhd-skill
-```
+**[How to install](https://github.com/Paulie-Aditya/adhd-skill/blob/docs/INSTALL.md)**
 
 ## Use
 
@@ -43,49 +36,22 @@ Not in our test: 10 prompts, 3 runs each, several with risks planted in them.
 | `/adhd` | 169 | 27/27 |
 | `/adhd max` | 102 | 27/27 |
 
-It's a small test, graded by Claude. Method, prompts and limits are in [BENCHMARK.md](BENCHMARK.md).
+It's a small test, graded by Claude. See the [method, prompts and limits](https://github.com/Paulie-Aditya/adhd-skill/blob/docs/BENCHMARK.md).
 
 ## Example
 
-> How do I add free HTTPS to my nginx site on Ubuntu?
+**Question:** How should I price a small SaaS tool for freelancers?
 
-The full reply with `/adhd max` (the reply without the skill was 331 words):
+The reply without the skill was 408 words. This is the full reply with `/adhd max`:
 
-> **Use Certbot** (free Let's Encrypt certificates, renews automatically). Swap in your domain:
+> **Charge one flat plan at about $15/month**, or $150/year, with a 14-day free trial and no free tier.
+> - **Adjust:** go to $25+ if it saves billable hours or helps them get paid; raise the price for new signups if almost nobody objects.
 >
-> ```bash
-> sudo apt update && sudo apt install -y certbot python3-certbot-nginx
-> sudo certbot --nginx -d example.com -d www.example.com
-> ```
->
-> **First check:** DNS points to this server, ports 80 and 443 are open, and `server_name` in your nginx config matches the domain.
-> **Then test renewal:** `sudo certbot renew --dry-run`
-
-## Keep it on all the time
-
-The skill lasts for one session. To make it the default, add this to `~/.claude/CLAUDE.md`:
-
-```markdown
-# Reply style
-
-Keep every reply short and skimmable:
-
-- Answer first. No intro or recap.
-- About 8 lines max, unless I ask for more.
-- Bullets, one idea each, bold the key word.
-- Long material goes in a file: give the path plus 3 bullets max.
-- Never cut decisions I need to make, failures, or money/security risks. Put them first.
-```
-
-## Install without the plugin
-
-It's one Markdown file. Save [`skills/adhd/SKILL.md`](skills/adhd/SKILL.md) as `~/.claude/skills/adhd/SKILL.md`.
-
-To change the rules, edit [`skills/adhd/SKILL.md`](skills/adhd/SKILL.md).
+> What does your tool do?
 
 ## Good to know
 
-- **Instructions only.** No scripts, hooks, network calls or data collection.
+- **Instructions only.** The skill is one Markdown file. It runs nothing, sends nothing and collects nothing.
 - **Not medical advice.** It's a reply style, made for people who skim.
 - **Want more structure?** [i-have-adhd](https://github.com/ayghri/i-have-adhd) is a separate, longer skill with more rules, including time estimates.
 
