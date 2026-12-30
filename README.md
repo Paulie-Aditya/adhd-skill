@@ -4,7 +4,7 @@
 
 A small skill for Claude Code. Type `/adhd` and every reply for the rest of the session is written to be read in about 10 seconds. `/adhd max` goes even shorter.
 
-**[How to install](https://github.com/Paulie-Aditya/adhd-skill/blob/docs/INSTALL.md)**
+**[Get it in Claude's plugin directory](https://claude.ai/customize/plugins/id/50283072-36e7-4786-917e-514b1f54ff8e%40anthropic-plugin-directory?via=directory)** or see [other ways to install](https://github.com/Paulie-Aditya/adhd-skill/blob/docs/INSTALL.md).
 
 ## Use
 
