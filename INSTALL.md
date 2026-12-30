@@ -1,6 +1,10 @@
 # Install
 
-## As a plugin
+## From Claude's plugin directory
+
+Open [ADHD in the directory](https://claude.ai/customize/plugins/id/50283072-36e7-4786-917e-514b1f54ff8e%40anthropic-plugin-directory?via=directory) and add it from there.
+
+## As a plugin from GitHub
 
 In Claude Code:
 
