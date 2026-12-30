@@ -1,5 +1,4 @@
 {
-  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "adhd-skill",
   "description": "Short, skimmable Claude replies with no walls of text.",
   "owner": {
